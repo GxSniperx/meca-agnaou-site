@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MECA AGNAOU SERVICES – Diagnostic Automobile</title>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(135deg, #e9f1fb, #ffffff);
+      color: #1f2937;
+    }
+
+    /* HEADER */
+    header {
+      background: #ffffff;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+    .container {
+      max-width: 1200px;
+      margin: auto;
+      padding: 20px;
+    }
+    .header-flex {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .logo {
+      font-size: 26px;
+      font-weight: 700;
+    }
+    .logo span { color: #8b1c1c; }
+    .phone {
+      font-weight: 600;
+      color: #0057b8;
+      font-size: 18px;
+    }
+
+    /* HERO */
+    .hero {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 50px;
+      padding: 90px 20px;
+      align-items: center;
+    }
+    .hero h1 {
+      font-size: 44px;
+      font-weight: 700;
+      margin-bottom: 15px;
+    }
+    .hero h2 {
+      font-size: 26px;
+      color: #0057b8;
+      margin-bottom: 20px;
+    }
+    .hero p {
+      line-height: 1.8;
+      font-size: 16px;
+    }
+    .hero img {
+      width: 100%;
+      border-radius: 25px;
+      box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+    }
+
+    .btn {
+      display: inline-block;
+      margin-top: 30px;
+      background: linear-gradient(135deg, #0057b8, #003f87);
+      color: white;
+      padding: 16px 38px;
+      border-radius: 50px;
+      text-decoration: none;
+      font-weight: 600;
+      box-shadow: 0 10px 25px rgba(0,87,184,0.4);
+    }
+
+    /* SECTIONS */
+    section { padding: 80px 20px; }
+    .white { background: white; }
+    h3 {
+      text-align: center;
+      font-size: 34px;
+      margin-bottom: 50px;
+    }
+
+    /* SERVICES */
+    .services {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 35px;
+    }
+    .service {
+      background: white;
+      border-radius: 25px;
+      padding: 30px;
+      text-align: center;
+      box-shadow: 0 15px 35px rgba(0,0,0,0.12);
+      transition: transform 0.3s;
+    }
+    .service:hover { transform: translateY(-8px); }
+    .service img {
+      width: 100%;
+      border-radius: 20px;
+      margin-bottom: 15px;
+    }
+    .service h4 { color: #0057b8; margin-bottom: 10px; }
+
+    /* CONTACT */
+    .contact {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 40px;
+    }
+    .contact-box {
+      background: #f0f4ff;
+      padding: 35px;
+      border-radius: 25px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    }
+    input, textarea {
+      width: 100%;
+      padding: 14px;
+      margin-bottom: 15px;
+      border-radius: 12px;
+      border: 1px solid #ccc;
+      font-family: inherit;
+    }
+    button {
+      width: 100%;
+      padding: 15px;
+      background: #0057b8;
+      color: white;
+      border: none;
+      border-radius: 30px;
+      font-size: 16px;
+      cursor: pointer;
+    }
+
+    /* FOOTER */
+    footer {
+      background: linear-gradient(135deg, #1f2937, #0f172a);
+      color: white;
+      text-align: center;
+      padding: 40px 20px;
+    }
+
+    /* WHATSAPP */
+    .whatsapp {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      background: #25D366;
+      color: white;
+      padding: 16px 24px;
+      border-radius: 50px;
+      text-decoration: none;
+      font-weight: 600;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.4);
+    }
+
+    @media (max-width: 900px) {
+      .hero, .contact { grid-template-columns: 1fr; }
+      .hero h1 { font-size: 32px; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="container header-flex">
+    <div class="logo">MECA <span>AGNAOU</span> SERVICES</div>
+    <div class="phone">📞 06 13 94 50 61</div>
+  </div>
+</header>
+
+<section class="hero container">
+  <div>
+    <h1>Diagnostic Automobile Professionnel</h1>
+    <h2>Automatique & Hydraulique</h2>
+    <p>
+      Spécialiste du diagnostic automobile moderne, des systèmes automatiques
+      et hydrauliques. Nous utilisons des équipements de pointe pour garantir
+      précision, rapidité et fiabilité.
+    </p>
+    <a class="btn" href="tel:0700158350">Appeler maintenant</a>
+  </div>
+  <div>
+    <img src="banner.jpg" alt="Diagnostic automobile">
+  </div>
+</section>
+
+<section class="white">
+  <div class="container">
+    <h3>À propos de nous</h3>
+    <p style="max-width:800px;margin:auto;text-align:center;">
+      MECA AGNAOU SERVICES accompagne particuliers et professionnels dans
+      le diagnostic, l’entretien et la réparation des véhicules modernes.
+    </p>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <h3>Nos Services</h3>
+    <div class="services">
+      <div class="service"><img src="service1.jpg"><h4>Diagnostic électronique</h4><p>Analyse des calculateurs et systèmes électroniques.</p></div>
+      <div class="service"><img src="service2.jpg"><h4>Systèmes hydrauliques</h4><p>Contrôle et réparation des circuits hydrauliques.</p></div>
+      <div class="service"><img src="service3.jpg"><h4>Boîtes automatiques</h4><p>Diagnostic et maintenance des transmissions.</p></div>
+      <div class="service"><img src="service4.jpg"><h4>Maintenance mécanique</h4><p>Interventions mécaniques professionnelles.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="white">
+  <div class="container">
+    <h3>Contact</h3>
+    <div class="contact">
+      <div>
+        <p><strong>Téléphone :</strong> 06 13 94 50 61</p>
+        <p><strong>Localisation :</strong> biougra, drb gnawa, A coté de bim</p>
+      </div>
+      <div class="contact-box">
+  <input type="text" id="nom" placeholder="Nom" required>
+  <input type="tel" id="telephone" placeholder="Téléphone" required>
+  <textarea id="message" rows="4" placeholder="Message" required></textarea>
+  <button onclick="envoyerWhatsApp()">Envoyer</button>
+</div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p><strong>MECA AGNAOU SERVICES</strong></p>
+  <p>Diagnostic Automobile • Automatique • Hydraulique</p>
+  <p>© 2026 Tous droits réservés</p>
+</footer>
+
+<a class="whatsapp" href="https://wa.me/212700158350" target="_blank">💬 WhatsApp</a>
+
+<script>
+function envoyerWhatsApp() {
+  var nom = document.getElementById("nom").value;
+  var tel = document.getElementById("telephone").value;
+  var message = document.getElementById("message").value;
+
+  if (nom === "" || tel === "" || message === "") {
+    alert("Veuillez remplir tous les champs.");
+    return;
+  }
+
+  var texte = 
+    "Bonjour MECA AGNAOU SERVICES,%0A%0A" +
+    "Nom : " + nom + "%0A" +
+    "Téléphone : " + tel + "%0A%0A" +
+    "Message : %0A" + message;
+
+  var numero = "212613945061"; // ton numéro WhatsApp
+  var url = "https://wa.me/" + numero + "?text=" + texte;
+
+  window.open(url, "_blank");
+}
+</script>
+
+</body>
+</html>
